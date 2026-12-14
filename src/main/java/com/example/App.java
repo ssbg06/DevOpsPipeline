@@ -1,7 +1,10 @@
 
+
 package com.example;
 
 public class App {
+
+    private String unusedVariable = "Hello";
 
     public static void main(String[] args) {
 
