@@ -17,7 +17,9 @@ pipeline {
 
         stage('SonarQube Analysis') {
             steps {
-                echo 'SonarQube configuration will be added next'
+                withSonarQubeEnv('SonarQube-Local') {
+                    bat 'mvn sonar:sonar -Dsonar.projectKey=DevOpsPipeline -Dsonar.projectName=DevOpsPipeline'
+                }
             }
         }
     }
